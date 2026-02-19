@@ -4,7 +4,7 @@ I’m an Information Security professional focused on building practical, real w
 
 My background blends security analysis, communication, and systems thinking. I’m especially interested in threat detection, SIEM engineering, GRC, and improving defensive workflows.
 
-I build to understand. I document to clarify. I iterate to improve.
+**I build to understand. I document to clarify. I iterate to improve.**
 
 
 🔭 What I’m Currently Working On
